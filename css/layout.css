@@ -1,0 +1,49 @@
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: var(--color-primary);
+    color: white;
+}
+
+.header__btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* GRID LAYOUT */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+/* CARD */
+.card {
+    background: var(--color-card);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.card__title {
+    margin-bottom: 0.5rem;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 22.4%;
+    background: var(--color-primary);
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

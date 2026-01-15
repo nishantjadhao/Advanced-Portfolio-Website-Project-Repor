@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body class="theme--light">
+
+    <!-- Header -->
+    <header class="header">
+        <h1 class="header__title">Nishant Portfolio</h1>
+        <button class="header__btn" onclick="toggleTheme()">Switch Theme</button>
+    </header>
+
+    <!-- Main Grid Layout -->
+    <main class="grid">
+        <section class="card card--intro">
+            <h2 class="card__title">About Me</h2>
+            <p class="card__text">I am a web developer learning advanced CSS concepts.</p>
+        </section>
+
+        <section class="card">
+            <h2 class="card__title">Skills</h2>
+            <ul class="card__list">
+                <li>HTML</li>
+                <li>CSS Grid</li>
+                <li>Flexbox</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2 class="card__title">Projects</h2>
+            <p class="card__text">Portfolio, Cart System, MERN Apps</p>
+        </section>
+
+        <section class="card">
+            <h2 class="card__title">Contact</h2>
+            <p class="card__text">Email: example@gmail.com</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">© 2026 Nishant</p>
+    </footer>
+
+    <script src="theme-switcher.js"></script>
+</body>
+</html>
